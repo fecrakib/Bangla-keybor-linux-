@@ -5,7 +5,7 @@
 
 ## ইনস্টল (বন্ধুও একইভাবে পারবে)
 ```bash
-git clone https://github.com/<আপনার-ইউজারনেম>/bijoy-linux.git
+git clone https://github.com/<fecrakib>/bijoy-linux.git
 cd bijoy-linux
 ./install.sh
 ```
